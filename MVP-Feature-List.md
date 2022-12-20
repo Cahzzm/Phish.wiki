@@ -22,5 +22,5 @@ Phish, an online shopping site, is a website for users to browse, review, and bu
 
 4. ## Comments / Reviews
 > * Users can view product reviews/comments
-> * Logged in users can add a review
-> * Logged in users can delete a review
+> * Users that bought the product can add a review
+> * Users that bought the product can delete a review
