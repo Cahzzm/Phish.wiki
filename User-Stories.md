@@ -51,7 +51,6 @@ Acceptance Criteria:
 
 ## Shopping Cart
 As a user, I want to be able to place products I browse through the listing to my shopping cart. If I no longer want to purchase the product I want to be able to remove it from my shopping cart or be able to update the number of that product I have in my cart.
-***
 
 Acceptance Criteria:
 * Preview image of product
