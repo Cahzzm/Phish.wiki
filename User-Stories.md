@@ -60,6 +60,7 @@ Acceptance Criteria:
 * Checkout button
 * Remove from cart button
 * Drop down you can use to select number of items
+***
 
 ## Reviews
 As a customer, I want to be able to review a product that I had previously purchased.
