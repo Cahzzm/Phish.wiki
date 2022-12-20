@@ -30,11 +30,9 @@ Phish, an online shopping site, is a website for users to browse, review, and bu
 > * Users will be redirected to product detail page on submit
 
 # Future Features
-***
 ## Categories
 > * Users will be able to view a list of products belonging to a specific category
 
 ## Favorites
-***
 > * Users will be able to add products to a list of favorites
 > * Users can then remove a product from their favorites list if they wish
