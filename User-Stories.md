@@ -26,3 +26,45 @@
   * At the main splash page of the site I'd like to:
     * Have a 'Demo User' button available to click with default access to the site as a normal user
     * This 'Demo User' should have pre-populated data as well as access to common site features to check out various CRUD aspects 
+***
+
+
+## Products
+
+### Product Listings
+As a user, I want to see a list of all products, so I can view products instead of having to look at each individually.
+
+Acceptance Criteria:
+* A grid of products showing off avg reviews, and price.
+* When I click on a product tile I want to see the details of the product.
+* The list is scrollable
+
+### Product Details
+As a user, I want to see a product's detail page, which includes more photos, and reviews so I can learn more about the product.
+
+Acceptance Criteria:
+* Photos on reel you can click through
+* Product name, price, rating, description
+* Reviews with the user who left the review
+* Having the ability to add the product to my cart
+***
+
+## Shopping Cart
+As a user, I want to be able to place products I browse through the listing to my shopping cart. If I no longer want to purchase the product I want to be able to remove it from my shopping cart or be able to update the number of that product I have in my cart.
+***
+
+Acceptance Criteria:
+* Preview image of product
+* Product name, price, description
+* Total
+* Checkout button
+* Remove from cart button
+* Drop down you can use to select number of items
+
+## Reviews
+As a customer, I want to be able to review a product that I had previously purchased.
+
+Acceptance Criteria:
+* A customer is able to rate their purchase
+* A customer is able to leave a comment / review of the product they purchased
+* A customer is able to delete or edit a review if they no longer wish to include it
