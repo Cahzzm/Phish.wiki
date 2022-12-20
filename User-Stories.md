@@ -68,3 +68,11 @@ Acceptance Criteria:
 * A customer is able to rate their purchase
 * A customer is able to leave a comment / review of the product they purchased
 * A customer is able to delete or edit a review if they no longer wish to include it
+***
+
+## Search
+As a customer, I want to be able to search for products by keyword, so I can browse a list of products that are relative to that keyword
+
+Acceptance Criteria:
+* Keyword search
+* Keywords closely matching product name can be used as well
