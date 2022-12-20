@@ -32,21 +32,26 @@
 ## Products
 
 ### Product Listings
-As a user, I want to see a list of all products, so I can view products instead of having to look at each individually.
+As a user, I want to see a list of all products, so I can view products instead of having to look at each individually. I would also like to be able to add any item I wish to sell to that product listing.
 
 Acceptance Criteria:
 * A grid of products showing off avg reviews, and price.
 * When I click on a product tile I want to see the details of the product.
 * The list is scrollable
+* There will be a button I can select that will prompt me to fill out the required info to add a product
+* After submitting my new product I will be redirected to the product's detail page
 
 ### Product Details
 As a user, I want to see a product's detail page, which includes more photos, and reviews so I can learn more about the product.
+If I own the product I would like to be able to edit the details of or remove my product from the list of all products
 
 Acceptance Criteria:
 * Photos on reel you can click through
 * Product name, price, rating, description
 * Reviews with the user who left the review
 * Having the ability to add the product to my cart
+* There will be a button I can select that will have my products current information prefilled where I can then change that information
+* If I own the product there will be a button displayed that will allow me to delete that product from product listings, but not before asking me if I'm sure I want to delete it
 ***
 
 ## Shopping Cart
@@ -70,9 +75,11 @@ Acceptance Criteria:
 * A customer is able to delete or edit a review if they no longer wish to include it
 ***
 
-## Search
-As a customer, I want to be able to search for products by keyword, so I can browse a list of products that are relative to that keyword
+## Wishlist
+As a user, If I come across any products that I do not wish to purchase right away, I would like to be able to add them to a wish list. This wish list will show all the products that I have added, where I can remove any products I no longer wish to have there, or edit the amount of one product in that list.
 
 Acceptance Criteria:
-* Keyword search
-* Keywords closely matching product name can be used as well
+* On a products detail page there should be a button that will allow me to add a product to my wish list
+* That button will navigate me to my wish list where I can see all the products I have added to that list
+* On that list there will be buttons belonging to a product's tile that will allow me to edit the details of that product
+* On that list there will be buttons belonging to a product's tile that will allow me to delete that product, removing from my wishlist
