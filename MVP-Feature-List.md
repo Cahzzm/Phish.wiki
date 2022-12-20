@@ -25,14 +25,15 @@ Phish, an online shopping site, is a website for users to browse, review, and bu
 > * Users that bought the product can add a review
 > * Users that bought the product can delete a review
 
-5. ## Search
-> * Users can search for a product with keywords
-> * Users will be redirected to product detail page on submit
+5. ## Wishlist
+> * Users will be able to add products to a wish list if they do not want to purchase a product right away
+> * From that list users will be able to add a product straight to their cart
+> * Users can then remove a product from their favorites list if they wish
 
 # Future Features
 ## Categories
 > * Users will be able to view a list of products belonging to a specific category
 
-## Favorites
-> * Users will be able to add products to a list of favorites
-> * Users can then remove a product from their favorites list if they wish
+## Search
+> * Users can search for a product with keywords
+> * Users will be redirected to product detail page on submit
