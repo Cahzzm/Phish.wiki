@@ -35,18 +35,16 @@
 As a user, I want to see a list of all products, so I can view products instead of having to look at each individually. I would also like to be able to add any item I wish to sell to that product listing.
 
 Acceptance Criteria:
-* A grid of products showing off avg reviews, and price.
 * When I click on a product tile I want to see the details of the product.
 * The list is scrollable
 * There will be a button I can select that will prompt me to fill out the required info to add a product
 * After submitting my new product I will be redirected to the product's detail page
 
 ### Product Details
-As a user, I want to see a product's detail page, which includes more photos, and reviews so I can learn more about the product.
+As a user, I want to see a product's detail page, so I can learn more about the product.
 If I own the product I would like to be able to edit the details of or remove my product from the list of all products
 
 Acceptance Criteria:
-* Photos on reel you can click through
 * Product name, price, rating, description
 * Reviews with the user who left the review
 * Having the ability to add the product to my cart
