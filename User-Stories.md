@@ -61,7 +61,6 @@ Acceptance Criteria:
 * Total
 * Checkout button
 * Remove from cart button
-* Drop down you can use to select number of items
 ***
 
 ## Reviews
